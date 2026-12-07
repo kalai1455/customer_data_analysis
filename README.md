@@ -1,4 +1,4 @@
-# customer_data_analysis
+# Customer Data Analysis
 
 Data Analytics project showcasing customer data analysis using Python, SQL and Power BI
 
@@ -95,22 +95,15 @@ Key findings include:
 ## 8. Project Structure
 
 Data-Analytics-Project/
-Dataset
-   └── dataset.csv
+1) Dataset - customer_shopping_behaviour.csv
 
-├── Python/
-   └── analysis.ipynb
+2) Python - customer_data_analysis.ipynb
 
-├── SQL/
-   └── analysis_queries.sql
+3) SQL - customer_data_analysis_sql.sql
 
-├── PowerBI/
-   └── dashboard.pbix
+4) PowerBI - customer_data_analysis_dashboard.pbix
 
-├── Images/
-   └── dashboard_preview.png
-
-└── README.md
+5) README.md
 
 ## 9. Conclusion
 

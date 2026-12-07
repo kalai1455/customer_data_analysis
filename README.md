@@ -95,22 +95,21 @@ Key findings include:
 ## 8. Project Structure
 
 Data-Analytics-Project/
-│
-├── Dataset/
-│   └── dataset.csv
-│
+Dataset
+   └── dataset.csv
+
 ├── Python/
-│   └── analysis.ipynb
-│
+   └── analysis.ipynb
+
 ├── SQL/
-│   └── analysis_queries.sql
-│
+   └── analysis_queries.sql
+
 ├── PowerBI/
-│   └── dashboard.pbix
-│
+   └── dashboard.pbix
+
 ├── Images/
-│   └── dashboard_preview.png
-│
+   └── dashboard_preview.png
+
 └── README.md
 
 ## 9. Conclusion

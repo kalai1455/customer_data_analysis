@@ -19,8 +19,6 @@ The main objective is to extract meaningful insights from the dataset, identify 
 | Tool | Purpose |
 | Python | Data loading, exploration, and preprocessing |
 | Pandas | Data manipulation and cleaning |
-| NumPy | Numerical operations |
-| Matplotlib / Seaborn | Exploratory Data Analysis and visualization |
 | MySQL Server | Data storage and SQL-based analysis |
 | SQL | Querying, aggregation, and extracting insights |
 | Power BI | Interactive dashboard development |
